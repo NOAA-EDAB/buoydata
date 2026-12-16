@@ -1,3 +1,15 @@
+# buoydata 1.0.11
+
+Data pull: December 16, 2026
+
+### Stations added 
+
+* 42032 - UTMSI_BUOY_1 - Environmental List 1415.02 (SPOT-33114C): [27.838,-96.5]. 2026-2026 (1 yrs).
+* 42033 - UTMSI_BUOY_2 - Environmental List 1415 (SPOT-33112C): [27.84,-97]. 2026-2026 (1 yrs).
+* 42034 - UTMSI_BUOY_3 - Hydro List 1415.01 (SPOT-33553C): [27.843,-97]. 2026-2026 (1 yrs).
+* 42416 - MS_State_SPOT_33439C - Biloxi Spotter - Mississippi Sound: [30.322,-88.828]. 2026-2026 (1 yrs).
+* 42417 - MS_State_SPOT_33441C - Gulfport Spotter - Mississippi Sound: [30.319,-88.973]. 2026-2026 (1 yrs).
+
 # buoydata 1.0.10
 
 Data pull: November 19, 2026
